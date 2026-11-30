@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1729343972669563028
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4459789170252986769}
+  m_Layer: 0
+  m_Name: Highway Segment
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4459789170252986769
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1729343972669563028}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 289.0075, y: 16.047411, z: 75.04257}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3091028530484440330}
+  - {fileID: 1661761528448234289}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &704957293139362058
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4459789170252986769}
+    m_Modifications:
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3475987005167163337, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_Name
+      value: Road Segment (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+--- !u!4 &1661761528448234289 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+  m_PrefabInstance: {fileID: 704957293139362058}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3756788997128118065
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4459789170252986769}
+    m_Modifications:
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10.569061
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0018615723
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3475987005167163337, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+      propertyPath: m_Name
+      value: Road Segment
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+--- !u!4 &3091028530484440330 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2217813505744417339, guid: db5ee43ac64611c408ec88ebc441daae, type: 3}
+  m_PrefabInstance: {fileID: 3756788997128118065}
+  m_PrefabAsset: {fileID: 0}
